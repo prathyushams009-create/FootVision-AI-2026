@@ -1,0 +1,41 @@
+﻿# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# AI model weights
+*.pt
+*.onnx
+
+# Uploaded and processed videos
+backend/uploads/*
+backend/processed/*
+backend/runs/
+
+# Generated database
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Flutter
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Secrets and credentials
+.env
+*.env
+*.pem
+*.key
